@@ -1,6 +1,8 @@
-# When does an HVAC sensor need to transmit?
+# Event-triggered temperature reporting for HVAC control
 
-With 10% packet loss, a model-based trigger attempted one transmission per eight samples on average. Its 95th-percentile tracking error was 0.175 °C, close to the 0.181 °C obtained by reporting every third sample.
+With 10% simulated packet loss, a prediction-based trigger attempted to send 12.5% of readings. Reporting every third sample sent 33.3%. The 95th-percentile tracking errors were 0.175 °C and 0.181 °C respectively.
+
+[Simulation](study.py) · [Transmission and reception rates](results/summary.csv) · [Individual weeks](results/runs.csv)
 
 ![Each point averages eight simulated weeks. Moving left reduces transmission attempts. Lower points track 24 °C more closely.](results/figure.svg)
 
